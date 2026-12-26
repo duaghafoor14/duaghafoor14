@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-Software Engineering student turning midnight ideas into working code, one bug and one commit at a time. Into ML, web dev, and figuring out how things work under the hood.
+Software Engineerings student turning midnight ideas into working code, one bug and one commit at a time. Into ML, web dev, and figuring out how things work under the hood.
 
 🔭 &nbsp;I'm currently working on **polishing my GitHub projects and sharpening my software engineering fundamentals**
 🌱 &nbsp;I'm currently learning **Deepening my knowledge of data structures &amp; algorithms, modern software development practices, and DevOps fundamentals**
